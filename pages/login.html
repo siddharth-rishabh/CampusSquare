@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in · Campus Square</title>
+  <meta name="description" content="Sign in to Campus Square, the college-exclusive social platform.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/login.css">
+</head>
+<body class="login-page">
+
+  <div class="page">
+
+    <!-- ============ LEFT: BRAND ============ -->
+    <aside class="brand-panel" aria-label="Campus Square">
+      <a class="logo" href="#" aria-label="Campus Square home">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-word">Campus<span class="logo-word-accent">Square</span></span>
+      </a>
+
+      <div class="brand-body">
+        <p class="brand-kicker">Vol. 01 &mdash; College only</p>
+        <p class="brand-tagline" id="brand-tagline">
+          <span class="tagline-line">Your campus.</span>
+          <span class="tagline-line">Your people.</span>
+          <span class="tagline-line tagline-line--accent">Your space.</span>
+        </p>
+
+        <!-- Editorial composition (decorative) -->
+        <div class="composition" aria-hidden="true">
+          <div class="tile tile--sun"></div>
+          <div class="tile tile--quarter"></div>
+          <div class="tile tile--stripes"></div>
+
+          <div class="tile tile--index">
+            <span class="index-label">Library</span>
+            <span class="index-label">Canteen</span>
+            <span class="index-label">Hostel</span>
+            <span class="index-label">Quad</span>
+          </div>
+          <div class="tile tile--post">
+            <span class="post-avatar"></span>
+            <span class="post-line post-line--long"></span>
+            <span class="post-line"></span>
+            <span class="post-line post-line--short"></span>
+          </div>
+          <div class="tile tile--ring"></div>
+
+          <div class="tile tile--arch"></div>
+          <div class="tile tile--split"></div>
+          <div class="tile tile--caption">
+            <span class="caption-number">24/7</span>
+            <span class="caption-text">Always on campus</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="brand-footer">Verified college students only.</p>
+    </aside>
+
+    <!-- ============ RIGHT: LOGIN ============ -->
+    <main class="login-panel">
+      <div class="login-inner">
+
+        <header class="login-header">
+          <h1 class="login-title">Welcome back.</h1>
+          <p class="login-subtitle">Your campus community is waiting.</p>
+        </header>
+
+        <form id="login-form" class="login-form" action="#" method="post" novalidate>
+
+          <div class="field">
+            <label class="field-label" for="username">Username</label>
+            <input
+              class="field-input"
+              type="text"
+              id="username"
+              name="username"
+              placeholder="e.g. aarav.sharma"
+              autocomplete="username"
+              autocapitalize="none"
+              spellcheck="false"
+              required>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="password">Password</label>
+            <div class="password-wrap">
+              <input
+                class="field-input field-input--password"
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Enter your password"
+                autocomplete="current-password"
+                required>
+              <button
+                class="password-toggle"
+                type="button"
+                id="password-toggle"
+                aria-controls="password"
+                aria-pressed="false"
+                aria-label="Show password">Show</button>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="checkbox">
+              <input class="checkbox-input" type="checkbox" id="remember-me" name="remember">
+              <label class="checkbox-label" for="remember-me">Remember me</label>
+            </div>
+            <a class="link link--muted" href="#" id="forgot-password">Forgot password?</a>
+          </div>
+
+          <!-- Empty on purpose: populated and cleared by JavaScript -->
+          <p class="form-error" id="login-error" role="alert" aria-live="polite"></p>
+
+          <button class="btn-submit" type="submit" id="submit-btn">Sign In</button>
+        </form>
+
+        <p class="login-footnote">
+          New to Campus Square?
+          <a class="link" href="#" id="request-access">Request access</a>
+        </p>
+
+      </div>
+    </main>
+
+  </div>
+
+</body>
+</html>
