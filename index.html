@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Home · Campus Square</title>
+  <meta name="description" content="Campus Square. The social platform for college students.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body class="app">
+
+  <!-- ICON SPRITE · usage: <svg class="icon"><use href="#i-name"/></svg> -->
+  <svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+    <symbol id="i-comment" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/><rect x="2" y="6" width="14" height="12" rx="2"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main-feed">Skip to feed</a>
+
+  <!-- =====================================================
+       TOP NAVIGATION
+       ===================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner">
+
+      <a class="logo" id="site-logo" href="#" aria-label="Campus Square home">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-word">campus square</span>
+      </a>
+
+      <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link is-active" id="nav-home" href="#" data-nav="home" aria-current="page">Home</a></li>
+          <li><a class="site-nav__link" id="nav-explore" href="#" data-nav="explore">Explore</a></li>
+          <li><a class="site-nav__link" id="nav-bookmarks" href="#" data-nav="bookmarks">Bookmarks</a></li>
+          <li>
+            <a class="site-nav__link" id="nav-notifications" href="#" data-nav="notifications">
+              Notifications
+              <span class="count-chip" id="notification-count">3<span class="sr-only"> unread</span></span>
+            </a>
+          </li>
+          <li>
+            <a class="site-nav__link site-nav__link--profile profile-link" id="nav-profile" href="#" data-nav="profile" data-username="aarav.sharma">
+              <img class="avatar avatar--xs" src="https://randomuser.me/api/portraits/men/32.jpg" alt="" width="24" height="24">
+              Profile
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <!-- Phone only -->
+        <button class="icon-btn mobile-only" id="mobile-search-btn" type="button" aria-label="Search">
+          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+        </button>
+        <a class="icon-btn mobile-only has-dot" id="mobile-notifications-link" href="#" aria-label="Notifications, 3 unread">
+          <svg class="icon" aria-hidden="true"><use href="#i-bell"/></svg>
+        </a>
+        <!-- Desktop / tablet -->
+        <button class="btn btn--primary btn--sm desktop-only" id="create-post-btn" type="button">
+          <svg class="icon icon--sm" aria-hidden="true"><use href="#i-plus"/></svg>
+          Create Post
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="page" id="main-feed">
+
+    <!-- =====================================================
+         FEED HEAD: masthead, stories, composer
+         ===================================================== -->
+    <div class="feed-head">
+
+      <div class="masthead">
+        <p class="dateline">Saturday, 12 December</p>
+        <h1 class="masthead__title">On campus <span class="marker">today</span></h1>
+      </div>
+
+      <!-- Stories -->
+      <section class="stories" id="stories" aria-label="Stories">
+        <ul class="stories-list" id="stories-list">
+          <li>
+            <button class="story story--own" id="story-own" type="button" data-username="aarav.sharma" aria-label="Add to your story">
+              <span class="story-ring story-ring--own">
+                <img class="story-avatar" src="https://randomuser.me/api/portraits/men/32.jpg" alt="" width="60" height="60">
+                <span class="story-add" aria-hidden="true"><svg class="icon icon--xs"><use href="#i-plus"/></svg></span>
+              </span>
+              <span class="story-name">Your story</span>
+            </button>
+          </li>
+          <li>
+            <button class="story" id="story-meher" type="button" data-username="meher.k" aria-label="View meher.k's story">
+              <span class="story-ring"><img class="story-avatar" src="https://randomuser.me/api/portraits/women/44.jpg" alt="" width="60" height="60"></span>
+              <span class="story-name">meher.k</span>
+            </button>
+          </li>
+          <li>
+            <button class="story" id="story-arjun" type="button" data-username="arjun.verma" aria-label="View arjun.verma's story">
+              <span class="story-ring"><img class="story-avatar" src="https://randomuser.me/api/portraits/men/45.jpg" alt="" width="60" height="60"></span>
+              <span class="story-name">arjun.verma</span>
+            </button>
+          </li>
+          <li>
+            <button class="story" id="story-tanvi" type="button" data-username="tanvi.iyer" aria-label="View tanvi.iyer's story">
+              <span class="story-ring"><img class="story-avatar" src="https://randomuser.me/api/portraits/women/68.jpg" alt="" width="60" height="60"></span>
+              <span class="story-name">tanvi.iyer</span>
+            </button>
+          </li>
+          <li>
+            <button class="story" id="story-kabir" type="button" data-username="kabir.malhotra" aria-label="View kabir.malhotra's story">
+              <span class="story-ring"><img class="story-avatar" src="https://randomuser.me/api/portraits/men/75.jpg" alt="" width="60" height="60"></span>
+              <span class="story-name">kabir.malhotra</span>
+            </button>
+          </li>
+          <li>
+            <button class="story is-seen" id="story-priya" type="button" data-username="priya.nair" aria-label="View priya.nair's story, already seen">
+              <span class="story-ring"><img class="story-avatar" src="https://randomuser.me/api/portraits/women/65.jpg" alt="" width="60" height="60"></span>
+              <span class="story-name">priya.nair</span>
+            </button>
+          </li>
+          <li>
+            <button class="story" id="story-dev" type="button" data-username="dev.patel" aria-label="View dev.patel's story">
+              <span class="story-ring"><img class="story-avatar" src="https://randomuser.me/api/portraits/men/22.jpg" alt="" width="60" height="60"></span>
+              <span class="story-name">dev.patel</span>
+            </button>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Composer -->
+      <section class="composer" id="post-composer" aria-label="Create a post">
+        <img class="avatar avatar--md" src="https://randomuser.me/api/portraits/men/32.jpg" alt="Your profile picture" width="44" height="44">
+        <form class="composer-form" id="composer-form" action="#" method="post">
+          <label class="sr-only" for="post-text-input">What's happening on campus?</label>
+          <textarea class="composer-input" id="post-text-input" name="post_text" rows="2" placeholder="What's happening on campus?"></textarea>
+          <div class="composer-bar">
+            <div class="composer-tools" id="composer-tools">
+              <label class="composer-tool" id="add-photo-btn" for="post-image-input">
+                <svg class="icon" aria-hidden="true"><use href="#i-image"/></svg>
+                <span class="composer-tool__label">Photo</span>
+                <input class="file-input" type="file" id="post-image-input" name="post_image" accept="image/*">
+              </label>
+              <label class="composer-tool" id="add-video-btn" for="post-video-input">
+                <svg class="icon" aria-hidden="true"><use href="#i-video"/></svg>
+                <span class="composer-tool__label">Video</span>
+                <input class="file-input" type="file" id="post-video-input" name="post_video" accept="video/*">
+              </label>
+              <button class="composer-tool" id="write-post-btn" type="button">
+                <svg class="icon" aria-hidden="true"><use href="#i-pen"/></svg>
+                <span class="composer-tool__label">Write a post</span>
+              </button>
+            </div>
+            <button class="btn btn--primary btn--sm" id="post-submit-btn" type="submit">Create Post</button>
+          </div>
+        </form>
+      </section>
+
+    </div>
+
+    <!-- =====================================================
+         MARGIN: discovery (events + trending)
+         Desktop: sticky column. Tablet/phone: scrolling strips
+         between the composer and the feed.
+         ===================================================== -->
+    <aside class="margin" id="discovery" aria-label="Discover on campus">
+
+      <section class="margin-section" id="upcoming-events" aria-labelledby="events-title">
+        <h2 class="margin-title" id="events-title">Coming up</h2>
+        <ul class="event-list">
+          <li class="event-item" id="event-1">
+            <a class="event-link" href="#">
+              <time class="event-date" datetime="2026-12-19"><span class="event-day">19</span><span class="event-month">Dec</span></time>
+              <span class="event-text">
+                <span class="event-name">Open Mic Night</span>
+                <span class="event-place">Studio B · 7 PM</span>
+              </span>
+            </a>
+          </li>
+          <li class="event-item" id="event-2">
+            <a class="event-link" href="#">
+              <time class="event-date" datetime="2026-12-20"><span class="event-day">20</span><span class="event-month">Dec</span></time>
+              <span class="event-text">
+                <span class="event-name">Design Jam, six hours</span>
+                <span class="event-place">Architecture Block, Room 204</span>
+              </span>
+            </a>
+          </li>
+          <li class="event-item" id="event-3">
+            <a class="event-link" href="#">
+              <time class="event-date" datetime="2026-12-23"><span class="event-day">23</span><span class="event-month">Dec</span></time>
+              <span class="event-text">
+                <span class="event-name">Alumni Q&amp;A on placements</span>
+                <span class="event-place">Seminar Hall · 4 PM</span>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="margin-section" id="trending" aria-labelledby="trending-title">
+        <h2 class="margin-title" id="trending-title">Trending</h2>
+        <ol class="trend-list">
+          <li><a class="trend-link" href="#" data-tag="CollegeFest"><span class="trend-index" aria-hidden="true">01</span><span class="trend-tag">#CollegeFest</span><span class="trend-count">2.4k</span></a></li>
+          <li><a class="trend-link" href="#" data-tag="PlacementSeason"><span class="trend-index" aria-hidden="true">02</span><span class="trend-tag">#PlacementSeason</span><span class="trend-count">1.9k</span></a></li>
+          <li><a class="trend-link" href="#" data-tag="CampusLife"><span class="trend-index" aria-hidden="true">03</span><span class="trend-tag">#CampusLife</span><span class="trend-count">1.4k</span></a></li>
+          <li><a class="trend-link" href="#" data-tag="Hackathon"><span class="trend-index" aria-hidden="true">04</span><span class="trend-tag">#Hackathon</span><span class="trend-count">864</span></a></li>
+          <li><a class="trend-link" href="#" data-tag="FinalYear"><span class="trend-index" aria-hidden="true">05</span><span class="trend-tag">#FinalYear</span><span class="trend-count">641</span></a></li>
+        </ol>
+      </section>
+
+      <footer class="margin-footer">
+        <a href="#">About</a>
+        <a href="#">Guidelines</a>
+        <a href="#">Privacy</a>
+        <span>© 2026 Campus Square</span>
+      </footer>
+    </aside>
+
+    <!-- =====================================================
+         FEED LIST
+         ===================================================== -->
+    <div class="feed-list">
+
+      <!-- Feed selector -->
+      <div class="feed-filter" id="feed-filters" role="tablist" aria-label="Feed filters">
+        <button class="feed-filter__btn is-active" id="filter-for-you" type="button" role="tab" aria-selected="true" aria-controls="feed-posts" data-filter="for-you">For You</button>
+        <button class="feed-filter__btn" id="filter-following" type="button" role="tab" aria-selected="false" aria-controls="feed-posts" data-filter="following">Following</button>
+        <button class="feed-filter__btn" id="filter-latest" type="button" role="tab" aria-selected="false" aria-controls="feed-posts" data-filter="latest">Latest</button>
+      </div>
+
+      <div class="feed" id="feed-posts" role="tabpanel" aria-label="Posts">
+
+        <!-- POST 1 · Event announcement (highlighted) -->
+        <article class="post post--event" id="post-1" data-post-id="1" data-post-type="event" aria-labelledby="post-1-author">
+          <header class="post-header">
+            <a class="avatar-link profile-link" href="#" data-username="cultural.society" aria-label="Visit cultural.society profile">
+              <span class="avatar avatar--md avatar--org" aria-hidden="true">CS</span>
+            </a>
+            <div class="post-meta">
+              <a class="post-username profile-link" id="post-1-author" href="#" data-username="cultural.society">cultural.society</a>
+              <p class="post-subline">Student Body · <time datetime="2026-12-12T13:40">2h</time></p>
+            </div>
+            <span class="post-kind">Event</span>
+            <button class="icon-btn post-menu-btn" type="button" aria-label="More options for post by cultural.society" aria-haspopup="menu">
+              <svg class="icon" aria-hidden="true"><use href="#i-more"/></svg>
+            </button>
+          </header>
+
+          <div class="post-body">
+            <div class="event-hero">
+              <p class="event-hero__date"><span class="event-hero__days">22–24</span><span class="event-hero__month">January 2027</span></p>
+              <div class="event-hero__info">
+                <h2 class="event-hero__title">Aarohan 2027</h2>
+                <p class="event-hero__meta">Main Grounds · 40+ events · Three days</p>
+              </div>
+            </div>
+            <p class="post-text">Registrations for dance, music, dramatics and the open mic go live tonight at 8 PM on the fest portal. Team entries close on 28 December. <a class="hashtag" href="#">#Aarohan2027</a> <a class="hashtag" href="#">#CollegeFest</a></p>
+            <a class="btn btn--ink btn--sm" id="aarohan-register-link" href="#">Register on the fest portal <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+
+          <div class="post-actions" role="group" aria-label="Post actions">
+            <button class="action-btn like-btn" type="button" aria-pressed="false" aria-label="Like">
+              <svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg><span class="action-count like-count">1,284</span>
+            </button>
+            <button class="action-btn comment-btn" type="button" aria-label="Comment">
+              <svg class="icon" aria-hidden="true"><use href="#i-comment"/></svg><span class="action-count comment-count">86</span>
+            </button>
+            <button class="action-btn share-btn" type="button" aria-label="Share">
+              <svg class="icon" aria-hidden="true"><use href="#i-share"/></svg>
+            </button>
+            <button class="action-btn bookmark-btn" type="button" aria-pressed="false" aria-label="Bookmark">
+              <svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg>
+            </button>
+          </div>
+
+          <footer class="post-footer">
+            <ul class="comment-preview">
+              <li><a class="comment-user profile-link" href="#">priya.nair</a> Dramatics team, see you at the portal at 8.</li>
+            </ul>
+            <a class="view-comments" href="#">View all 86 comments</a>
+            <form class="comment-form" action="#" method="post">
+              <label class="sr-only" for="comment-input-1">Add a comment on cultural.society's post</label>
+              <input class="comment-input" type="text" id="comment-input-1" name="comment" placeholder="Add a comment" autocomplete="off">
+              <button class="comment-submit" type="submit">Post</button>
+            </form>
+          </footer>
+        </article>
+
+        <!-- POST 2 · Student photography (image-led) -->
+        <article class="post post--photo" id="post-2" data-post-id="2" data-post-type="photography" aria-labelledby="post-2-author">
+          <header class="post-header">
+            <a class="avatar-link profile-link" href="#" data-username="meher.k" aria-label="Visit meher.k profile">
+              <img class="avatar avatar--md" src="https://randomuser.me/api/portraits/women/44.jpg" alt="" width="44" height="44">
+            </a>
+            <div class="post-meta">
+              <a class="post-username profile-link" id="post-2-author" href="#" data-username="meher.k">meher.k</a>
+              <p class="post-subline">Architecture · 3rd Year · <time datetime="2026-12-12T10:55">5h</time></p>
+            </div>
+            <span class="post-kind">Photography</span>
+            <button class="icon-btn post-menu-btn" type="button" aria-label="More options for post by meher.k" aria-haspopup="menu">
+              <svg class="icon" aria-hidden="true"><use href="#i-more"/></svg>
+            </button>
+          </header>
+
+          <figure class="photo">
+            <img src="https://picsum.photos/seed/campus-golden-hour/900/1125" alt="Evening light falling across a wide set of stone steps" width="900" height="1125" loading="lazy">
+            <figcaption class="photo-caption"><span>Library steps, 5:40 PM</span><span>Fujifilm X-T30 · no edits</span></figcaption>
+          </figure>
+
+          <div class="post-actions" role="group" aria-label="Post actions">
+            <button class="action-btn like-btn" type="button" aria-pressed="false" aria-label="Like">
+              <svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg><span class="action-count like-count">642</span>
+            </button>
+            <button class="action-btn comment-btn" type="button" aria-label="Comment">
+              <svg class="icon" aria-hidden="true"><use href="#i-comment"/></svg><span class="action-count comment-count">28</span>
+            </button>
+            <button class="action-btn share-btn" type="button" aria-label="Share">
+              <svg class="icon" aria-hidden="true"><use href="#i-share"/></svg>
+            </button>
+            <button class="action-btn bookmark-btn" type="button" aria-pressed="false" aria-label="Bookmark">
+              <svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg>
+            </button>
+          </div>
+
+          <div class="post-body">
+            <p class="post-text">Fifteen minutes a day, the whole block turns this colour. Worth skipping the last lecture for. <a class="hashtag" href="#">#CampusLife</a> <a class="hashtag" href="#">#CampusPhotography</a></p>
+          </div>
+
+          <footer class="post-footer">
+            <ul class="comment-preview">
+              <li><a class="comment-user profile-link" href="#">tanvi.iyer</a> Third time I've walked past this and never looked up.</li>
+            </ul>
+            <a class="view-comments" href="#">View all 28 comments</a>
+            <form class="comment-form" action="#" method="post">
+              <label class="sr-only" for="comment-input-2">Add a comment on meher.k's post</label>
+              <input class="comment-input" type="text" id="comment-input-2" name="comment" placeholder="Add a comment" autocomplete="off">
+              <button class="comment-submit" type="submit">Post</button>
+            </form>
+          </footer>
+        </article>
+
+        <!-- POST 3 · Project showcase (split, boxed) -->
+        <article class="post post--project" id="post-3" data-post-id="3" data-post-type="project" aria-labelledby="post-3-author">
+          <header class="post-header">
+            <a class="avatar-link profile-link" href="#" data-username="kabir.malhotra" aria-label="Visit kabir.malhotra profile">
+              <img class="avatar avatar--md" src="https://randomuser.me/api/portraits/men/75.jpg" alt="" width="44" height="44">
+            </a>
+            <div class="post-meta">
+              <a class="post-username profile-link" id="post-3-author" href="#" data-username="kabir.malhotra">kabir.malhotra</a>
+              <p class="post-subline">Electronics &amp; Comm. · Final Year · <time datetime="2026-12-11T18:20">Yesterday</time></p>
+            </div>
+            <span class="post-kind">Project</span>
+            <button class="icon-btn post-menu-btn" type="button" aria-label="More options for post by kabir.malhotra" aria-haspopup="menu">
+              <svg class="icon" aria-hidden="true"><use href="#i-more"/></svg>
+            </button>
+          </header>
+
+          <div class="project">
+            <figure class="project-media">
+              <img src="https://picsum.photos/seed/campus-shuttle-build/720/600" alt="Circuit board mounted inside a shuttle bus dashboard" width="720" height="600" loading="lazy">
+            </figure>
+            <div class="project-info">
+              <h2 class="project-title">Hostel shuttle tracker</h2>
+              <p class="post-text">Week 6. ESP32 modules are on all three buses and the map updates every 4 seconds. Next up is ETA prediction, and I'm looking for a frontend person who can make it not ugly. <a class="hashtag" href="#">#FinalYear</a> <a class="hashtag" href="#">#BuildInPublic</a></p>
+              <ul class="tech-tags" aria-label="Tech stack">
+                <li>ESP32</li><li>MQTT</li><li>Node.js</li><li>Leaflet</li>
+              </ul>
+              <a class="text-link" id="post-3-buildlog" href="#">Read the build log <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </div>
+
+          <div class="post-actions" role="group" aria-label="Post actions">
+            <button class="action-btn like-btn" type="button" aria-pressed="false" aria-label="Like">
+              <svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg><span class="action-count like-count">219</span>
+            </button>
+            <button class="action-btn comment-btn" type="button" aria-label="Comment">
+              <svg class="icon" aria-hidden="true"><use href="#i-comment"/></svg><span class="action-count comment-count">34</span>
+            </button>
+            <button class="action-btn share-btn" type="button" aria-label="Share">
+              <svg class="icon" aria-hidden="true"><use href="#i-share"/></svg>
+            </button>
+            <button class="action-btn bookmark-btn" type="button" aria-pressed="true" aria-label="Remove bookmark">
+              <svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg>
+            </button>
+          </div>
+
+          <footer class="post-footer">
+            <ul class="comment-preview">
+              <li><a class="comment-user profile-link" href="#">nisha.menon</a> I'll take the frontend. DM me the API shape.</li>
+            </ul>
+            <a class="view-comments" href="#">View all 34 comments</a>
+            <form class="comment-form" action="#" method="post">
+              <label class="sr-only" for="comment-input-3">Add a comment on kabir.malhotra's post</label>
+              <input class="comment-input" type="text" id="comment-input-3" name="comment" placeholder="Add a comment" autocomplete="off">
+              <button class="comment-submit" type="submit">Post</button>
+            </form>
+          </footer>
+        </article>
+
+        <!-- INLINE DISCOVERY · Suggested students -->
+        <section class="suggest-strip" id="suggested-students" aria-labelledby="suggested-title">
+          <div class="suggest-strip__head">
+            <h2 class="suggest-strip__title" id="suggested-title">People worth following</h2>
+            <p class="suggest-strip__sub">From other departments</p>
+          </div>
+          <ul class="suggest-list">
+            <li class="suggest-item">
+              <a class="profile-link" href="#" data-username="sanya.gupta" aria-label="Visit sanya.gupta profile">
+                <img class="avatar avatar--lg" src="https://randomuser.me/api/portraits/women/26.jpg" alt="" width="56" height="56" loading="lazy">
+              </a>
+              <a class="suggest-name profile-link" href="#" data-username="sanya.gupta">sanya.gupta</a>
+              <p class="suggest-sub">Architecture · 3rd Year</p>
+              <button class="btn btn--outline btn--xs follow-btn" type="button" aria-pressed="false" data-username="sanya.gupta" aria-label="Follow sanya.gupta">Follow</button>
+            </li>
+            <li class="suggest-item">
+              <a class="profile-link" href="#" data-username="vihaan.reddy" aria-label="Visit vihaan.reddy profile">
+                <img class="avatar avatar--lg" src="https://randomuser.me/api/portraits/men/12.jpg" alt="" width="56" height="56" loading="lazy">
+              </a>
+              <a class="suggest-name profile-link" href="#" data-username="vihaan.reddy">vihaan.reddy</a>
+              <p class="suggest-sub">Electronics · Final Year</p>
+              <button class="btn btn--outline btn--xs follow-btn" type="button" aria-pressed="false" data-username="vihaan.reddy" aria-label="Follow vihaan.reddy">Follow</button>
+            </li>
+            <li class="suggest-item">
+              <a class="profile-link" href="#" data-username="nisha.menon" aria-label="Visit nisha.menon profile">
+                <img class="avatar avatar--lg" src="https://randomuser.me/api/portraits/women/90.jpg" alt="" width="56" height="56" loading="lazy">
+              </a>
+              <a class="suggest-name profile-link" href="#" data-username="nisha.menon">nisha.menon</a>
+              <p class="suggest-sub">Design · 1st Year</p>
+              <button class="btn btn--outline btn--xs follow-btn" type="button" aria-pressed="false" data-username="nisha.menon" aria-label="Follow nisha.menon">Follow</button>
+            </li>
+            <li class="suggest-item">
+              <a class="profile-link" href="#" data-username="ishaan.bose" aria-label="Visit ishaan.bose profile">
+                <img class="avatar avatar--lg" src="https://randomuser.me/api/portraits/men/51.jpg" alt="" width="56" height="56" loading="lazy">
+              </a>
+              <a class="suggest-name profile-link" href="#" data-username="ishaan.bose">ishaan.bose</a>
+              <p class="suggest-sub">Mechanical · 2nd Year</p>
+              <button class="btn btn--outline btn--xs follow-btn" type="button" aria-pressed="false" data-username="ishaan.bose" aria-label="Follow ishaan.bose">Follow</button>
+            </li>
+          </ul>
+        </section>
+
+        <!-- POST 4 · Achievement (text-led with stat strip) -->
+        <article class="post post--achievement" id="post-4" data-post-id="4" data-post-type="achievement" aria-labelledby="post-4-author">
+          <header class="post-header">
+            <a class="avatar-link profile-link" href="#" data-username="arjun.verma" aria-label="Visit arjun.verma profile">
+              <img class="avatar avatar--md" src="https://randomuser.me/api/portraits/men/45.jpg" alt="" width="44" height="44">
+            </a>
+            <div class="post-meta">
+              <a class="post-username profile-link" id="post-4-author" href="#" data-username="arjun.verma">arjun.verma</a>
+              <p class="post-subline">Computer Science · 3rd Year · <time datetime="2026-12-12T07:30">8h</time></p>
+            </div>
+            <span class="post-kind">Achievement</span>
+            <button class="icon-btn post-menu-btn" type="button" aria-label="More options for post by arjun.verma" aria-haspopup="menu">
+              <svg class="icon" aria-hidden="true"><use href="#i-more"/></svg>
+            </button>
+          </header>
+
+          <div class="post-body">
+            <dl class="stat-strip">
+              <div class="stat"><dt>Result</dt><dd><span class="marker">2nd</span></dd></div>
+              <div class="stat"><dt>Duration</dt><dd>36 hrs</dd></div>
+              <div class="stat"><dt>Teams</dt><dd>112</dd></div>
+            </dl>
+            <p class="post-text">Team Null Pointers took second place at the inter-college hackathon. We built a flood-alert tool that reads river-gauge data and texts ward volunteers when levels cross a threshold. Thank you to Prof. Deshmukh for the mentoring, and to the canteen for staying open till 2 AM. <a class="hashtag" href="#">#Hackathon</a></p>
+          </div>
+
+          <div class="post-actions" role="group" aria-label="Post actions">
+            <button class="action-btn like-btn" type="button" aria-pressed="true" aria-label="Unlike">
+              <svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg><span class="action-count like-count">342</span>
+            </button>
+            <button class="action-btn comment-btn" type="button" aria-label="Comment">
+              <svg class="icon" aria-hidden="true"><use href="#i-comment"/></svg><span class="action-count comment-count">47</span>
+            </button>
+            <button class="action-btn share-btn" type="button" aria-label="Share">
+              <svg class="icon" aria-hidden="true"><use href="#i-share"/></svg>
+            </button>
+            <button class="action-btn bookmark-btn" type="button" aria-pressed="false" aria-label="Bookmark">
+              <svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg>
+            </button>
+          </div>
+
+          <footer class="post-footer">
+            <ul class="comment-preview">
+              <li><a class="comment-user profile-link" href="#">kabir.malhotra</a> Flood data pipeline is the best thing I saw all weekend.</li>
+            </ul>
+            <a class="view-comments" href="#">View all 47 comments</a>
+            <form class="comment-form" action="#" method="post">
+              <label class="sr-only" for="comment-input-4">Add a comment on arjun.verma's post</label>
+              <input class="comment-input" type="text" id="comment-input-4" name="comment" placeholder="Add a comment" autocomplete="off">
+              <button class="comment-submit" type="submit">Post</button>
+            </form>
+          </footer>
+        </article>
+
+        <!-- POST 5 · Funny campus moment (oversized type) -->
+        <article class="post post--moment" id="post-5" data-post-id="5" data-post-type="moment" aria-labelledby="post-5-author">
+          <header class="post-header post-header--compact">
+            <a class="avatar-link profile-link" href="#" data-username="tanvi.iyer" aria-label="Visit tanvi.iyer profile">
+              <img class="avatar avatar--sm" src="https://randomuser.me/api/portraits/women/68.jpg" alt="" width="36" height="36">
+            </a>
+            <div class="post-meta">
+              <a class="post-username profile-link" id="post-5-author" href="#" data-username="tanvi.iyer">tanvi.iyer</a>
+              <p class="post-subline">Electronics · 2nd Year · <time datetime="2026-12-12T06:10">10h</time></p>
+            </div>
+            <span class="post-kind">Moment</span>
+            <button class="icon-btn post-menu-btn" type="button" aria-label="More options for post by tanvi.iyer" aria-haspopup="menu">
+              <svg class="icon" aria-hidden="true"><use href="#i-more"/></svg>
+            </button>
+          </header>
+
+          <div class="post-body">
+            <p class="post-text post-text--display">Day 41 of asking the canteen uncle if the samosas are fresh. He says “abhi nikle hain” every single time. Fastest 45 minutes in the history of frying. <a class="hashtag" href="#">#CampusLife</a></p>
+          </div>
+
+          <div class="post-actions" role="group" aria-label="Post actions">
+            <button class="action-btn like-btn" type="button" aria-pressed="false" aria-label="Like">
+              <svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg><span class="action-count like-count">915</span>
+            </button>
+            <button class="action-btn comment-btn" type="button" aria-label="Comment">
+              <svg class="icon" aria-hidden="true"><use href="#i-comment"/></svg><span class="action-count comment-count">103</span>
+            </button>
+            <button class="action-btn share-btn" type="button" aria-label="Share">
+              <svg class="icon" aria-hidden="true"><use href="#i-share"/></svg>
+            </button>
+            <button class="action-btn bookmark-btn" type="button" aria-pressed="false" aria-label="Bookmark">
+              <svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg>
+            </button>
+          </div>
+
+          <footer class="post-footer">
+            <ul class="comment-preview">
+              <li><a class="comment-user profile-link" href="#">dev.patel</a> He told me the same thing at 9 AM and 4 PM.</li>
+            </ul>
+            <form class="comment-form" action="#" method="post">
+              <label class="sr-only" for="comment-input-5">Add a comment on tanvi.iyer's post</label>
+              <input class="comment-input" type="text" id="comment-input-5" name="comment" placeholder="Add a comment" autocomplete="off">
+              <button class="comment-submit" type="submit">Post</button>
+            </form>
+          </footer>
+        </article>
+
+        <!-- POST 6 · Discussion / question (threaded) -->
+        <article class="post post--discussion" id="post-6" data-post-id="6" data-post-type="question" aria-labelledby="post-6-author">
+          <header class="post-header">
+            <a class="avatar-link profile-link" href="#" data-username="rhea.kapoor" aria-label="Visit rhea.kapoor profile">
+              <img class="avatar avatar--md" src="https://randomuser.me/api/portraits/women/33.jpg" alt="" width="44" height="44">
+            </a>
+            <div class="post-meta">
+              <a class="post-username profile-link" id="post-6-author" href="#" data-username="rhea.kapoor">rhea.kapoor</a>
+              <p class="post-subline">Mechanical · 2nd Year · <time datetime="2026-12-11T21:15">Yesterday</time></p>
+            </div>
+            <span class="post-kind">Question</span>
+            <button class="icon-btn post-menu-btn" type="button" aria-label="More options for post by rhea.kapoor" aria-haspopup="menu">
+              <svg class="icon" aria-hidden="true"><use href="#i-more"/></svg>
+            </button>
+          </header>
+
+          <div class="post-body">
+            <h2 class="question-title">Honest question for seniors: minor in CS, or go deep on thermal?</h2>
+            <p class="post-text">Registration closes Friday and I keep changing my mind every six hours. What did you pick, and would you pick it again? <a class="hashtag" href="#">#Advice</a> <a class="hashtag" href="#">#PlacementSeason</a></p>
+          </div>
+
+          <div class="post-actions" role="group" aria-label="Post actions">
+            <button class="action-btn like-btn" type="button" aria-pressed="false" aria-label="Like">
+              <svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg><span class="action-count like-count">74</span>
+            </button>
+            <button class="action-btn comment-btn" type="button" aria-label="Comment">
+              <svg class="icon" aria-hidden="true"><use href="#i-comment"/></svg><span class="action-count comment-count">62</span>
+            </button>
+            <button class="action-btn share-btn" type="button" aria-label="Share">
+              <svg class="icon" aria-hidden="true"><use href="#i-share"/></svg>
+            </button>
+            <button class="action-btn bookmark-btn" type="button" aria-pressed="false" aria-label="Bookmark">
+              <svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg>
+            </button>
+          </div>
+
+          <footer class="post-footer">
+            <ul class="comment-preview comment-preview--thread">
+              <li><a class="comment-user profile-link" href="#">priya.nair</a> Minor in CS. Every core course ends up using Python anyway.</li>
+              <li><a class="comment-user profile-link" href="#">arjun.verma</a> Pick what you'd build on a weekend. Placements ask what you made, not what you minored in.</li>
+            </ul>
+            <a class="view-comments" href="#">View all 62 comments</a>
+            <form class="comment-form" action="#" method="post">
+              <label class="sr-only" for="comment-input-6">Add a comment on rhea.kapoor's post</label>
+              <input class="comment-input" type="text" id="comment-input-6" name="comment" placeholder="Share what you picked" autocomplete="off">
+              <button class="comment-submit" type="submit">Post</button>
+            </form>
+          </footer>
+        </article>
+
+      </div>
+    </div>
+
+  </main>
+
+  <!-- =====================================================
+       BOTTOM NAVIGATION (phones)
+       ===================================================== -->
+  <nav class="bottom-nav" id="mobile-nav" aria-label="Mobile navigation">
+    <ul class="bottom-nav__list">
+      <li>
+        <a class="bottom-nav__link is-active" id="mobile-nav-home" href="#" data-nav="home" aria-current="page">
+          <svg class="icon" aria-hidden="true"><use href="#i-home"/></svg><span>Home</span>
+        </a>
+      </li>
+      <li>
+        <a class="bottom-nav__link" id="mobile-nav-explore" href="#" data-nav="explore">
+          <svg class="icon" aria-hidden="true"><use href="#i-compass"/></svg><span>Explore</span>
+        </a>
+      </li>
+      <li>
+        <button class="bottom-nav__create" id="create-post-mobile-btn" type="button" aria-label="Create post">
+          <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>
+        </button>
+      </li>
+      <li>
+        <a class="bottom-nav__link" id="mobile-nav-bookmarks" href="#" data-nav="bookmarks">
+          <svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg><span>Saved</span>
+        </a>
+      </li>
+      <li>
+        <a class="bottom-nav__link profile-link" id="mobile-nav-profile" href="#" data-nav="profile" data-username="aarav.sharma">
+          <svg class="icon" aria-hidden="true"><use href="#i-user"/></svg><span>Profile</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+</body>
+</html>
