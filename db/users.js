@@ -1,4 +1,4 @@
-const COLLEGE_NAME = "Aarohan Institute of Technology & Arts";
+const COLLEGE_NAME = "Chandigarh Group of Colleges, Landran";
 
 const users = [
   {
@@ -302,3 +302,5 @@ const users = [
     createdAt: "2026-12-04T14:30:00Z"
   }
 ];
+
+export default users;
