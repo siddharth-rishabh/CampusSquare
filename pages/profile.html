@@ -97,15 +97,15 @@
 
       <div class="profile-body">
 
-        <img class="profile-avatar" id="profile-avatar" src="../assets/sidd_avatar.jpeg" alt="Siddharth Rishabh's profile picture" width="152" height="152">
+        <img class="profile-avatar" id="profile-avatar" src="" alt="Siddharth Rishabh's profile picture" width="152" height="152">
 
         <div class="profile-identity">
           <h1 class="profile-name" id="profile-name">Test name</h1>
           <p class="profile-username" id="profile-username">@test</p>
           <ul class="profile-meta" id="profile-meta">
-            <li id="profile-college"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-cap"/></svg>test college</li>
-            <li id="profile-department"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-user"/></svg>Electronics &amp; Communication · Class of 2027</li>
-            <li id="profile-location"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-pin"/></svg></li>
+            <li ><svg class="icon icon--sm" aria-hidden="true"><use href="#i-cap"/></svg><span id="profile-college">test college</span></li>
+            <li ><svg class="icon icon--sm" aria-hidden="true"><use href="#i-user"/></svg><span id="profile-department">Electronics &amp; Communication</span>· Class of<span id="profile-passingYear">test</span></li>
+            <li ><svg class="icon icon--sm" aria-hidden="true"><use href="#i-pin"/></svg><span id="profile-location">test location</span></li>
           </ul>
         </div>
 
@@ -122,19 +122,19 @@
 
         <div class="profile-about">
           <p class="profile-bio" id="profile-bio">ECE student, JavaScript convert. I build small apps for annoying problems, lead teams on very little sleep, and believe every project deserves a better loading state.</p>
-          <ul class="profile-interests" id="profile-interests" aria-label="Interests">
+          <!-- <ul class="profile-interests" id="profile-interests" aria-label="Interests">
             <li><a class="hashtag" href="#" data-tag="WebDev">#WebDev</a></li>
             <li><a class="hashtag" href="#" data-tag="Hackathons">#Hackathons</a></li>
             <li><a class="hashtag" href="#" data-tag="MERN">#MERN</a></li>
             <li><a class="hashtag" href="#" data-tag="CampusLife">#CampusLife</a></li>
             <li><a class="hashtag" href="#" data-tag="ChaiOverCoffee">#ChaiOverCoffee</a></li>
-          </ul>
+          </ul> -->
         </div>
 
         <ul class="profile-stats" id="profile-stats" aria-label="Profile statistics">
-          <li><a class="stat" id="stat-posts" href="#profile-gallery"><strong class="stat__value">38</strong><span class="stat__label">Posts</span></a></li>
-          <li><a class="stat" id="stat-followers" href="#"><strong class="stat__value">1,240</strong><span class="stat__label">Followers</span></a></li>
-          <li><a class="stat" id="stat-following" href="#"><strong class="stat__value">312</strong><span class="stat__label">Following</span></a></li>
+          <li><a class="stat"  href="#profile-gallery"><strong class="stat__value" id="stat-posts">00</strong><span class="stat__label">Posts</span></a></li>
+          <li><a class="stat" href="#"><strong class="stat__value" id="stat-followers">0000</strong><span class="stat__label">Followers</span></a></li>
+          <li><a class="stat" href="#"><strong class="stat__value" id="stat-following">0000</strong><span class="stat__label">Following</span></a></li>
         </ul>
 
       </div>
@@ -303,10 +303,10 @@
         <section class="detail detail--education" id="detail-education" aria-labelledby="detail-education-title">
           <h3 class="detail__title" id="detail-education-title">Education</h3>
           <dl class="facts">
-            <div><dt>College</dt><dd>Meridian Institute of Technology</dd></div>
-            <div><dt>Branch</dt><dd>Electronics &amp; Communication</dd></div>
-            <div><dt>Batch</dt><dd>2023 – 2027</dd></div>
-            <div><dt>Hostel</dt><dd>Block C</dd></div>
+            <div><dt>College</dt><dd id="about-college">Test</dd></div>
+            <div><dt>Branch</dt><dd id="about-department">Electronics &amp; test</dd></div>
+            <div><dt>Batch</dt><dd id="about-passingYear">test</dd></div>
+            <div><dt>Degree</dt><dd id="degree">Test</dd></div>
           </dl>
         </section>
 
