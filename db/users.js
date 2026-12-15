@@ -6,7 +6,7 @@ const users = [
     username: "siddharth",
     name: "Siddharth Rishabh",
     bio: "Building things, learning every day.",
-    avatar: "https://randomuser.me/api/portraits/men/1.jpg",
+    avatar: "../assets/sidd_avatar.jpeg",
     coverImage: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1200&q=80",
     department: "Computer Science",
     degree: "B.Tech",
