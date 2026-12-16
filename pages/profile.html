@@ -386,6 +386,155 @@
     </ul>
 </nav>
 
+
+
+<!-- EDIT PROFILE MODAL -->
+<div class="edit-profile-overlay" id="edit-profile-overlay">
+
+  <section
+    class="edit-profile-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="edit-profile-title"
+  >
+
+    <!-- Modal Header -->
+    <header class="edit-profile-modal__header">
+      <div>
+        <h2 class="edit-profile-modal__title" id="edit-profile-title">
+          Edit profile
+        </h2>
+        <p>Update your personal information.</p>
+      </div>
+
+      <button
+        class="icon-btn"
+        type="button"
+        id="close-edit-profile"
+        aria-label="Close edit profile"
+      >
+        &times;
+      </button>
+    </header>
+
+    <!-- Modal Body -->
+    <div class="edit-profile-modal__body">
+
+      <form class="edit-profile-form" id="edit-profile-form">
+
+        <!-- Personal Information -->
+        <section class="edit-profile-section">
+          <h3 class="edit-profile-section__title">
+            Personal information
+          </h3>
+
+          <div class="edit-profile-field">
+            <label for="edit-name">Full name</label>
+            <input
+              type="text"
+              id="edit-name"
+              name="name"
+              placeholder="Your full name"
+              required
+            >
+          </div>
+
+          <div class="edit-profile-field">
+            <label for="edit-username">Username</label>
+            <input
+              type="text"
+              id="edit-username"
+              name="username"
+              placeholder="Your username"
+              required
+            >
+          </div>
+
+          <div class="edit-profile-field">
+            <label for="edit-bio">Bio</label>
+            <textarea
+              id="edit-bio"
+              name="bio"
+              placeholder="Tell people a little about yourself..."
+              maxlength="160"
+            ></textarea>
+          </div>
+
+          <div class="edit-profile-field">
+            <label for="edit-hometown">Hometown</label>
+            <input
+              type="text"
+              id="edit-hometown"
+              name="hometown"
+              placeholder="Your hometown"
+            >
+          </div>
+        </section>
+
+        <!-- Education -->
+        <section class="edit-profile-section">
+          <h3 class="edit-profile-section__title">
+            Education
+          </h3>
+
+          <div class="edit-profile-field">
+            <label for="edit-department">Department</label>
+            <input
+              type="text"
+              id="edit-department"
+              name="department"
+              placeholder="e.g. Computer Science"
+            >
+          </div>
+
+          <div class="edit-profile-field">
+            <label for="edit-degree">Degree</label>
+            <input
+              type="text"
+              id="edit-degree"
+              name="degree"
+              placeholder="e.g. B.Tech"
+            >
+          </div>
+
+          <div class="edit-profile-field">
+            <label for="edit-graduation">Graduation year</label>
+            <input
+              type="number"
+              id="edit-graduation"
+              name="graduationYear"
+              placeholder="e.g. 2026"
+              min="2020"
+              max="2035"
+            >
+          </div>
+        </section>
+
+        <!-- Modal Footer -->
+        <footer class="edit-profile-modal__footer">
+          <button
+            class="btn btn--outline btn--sm"
+            type="button"
+            id="cancel-edit-profile"
+          >
+            Cancel
+          </button>
+
+          <button
+            class="btn btn--primary btn--sm"
+            type="submit"
+          >
+            Save changes
+          </button>
+        </footer>
+
+      </form>
+    </div>
+
+  </section>
+</div>
+
+
 <script type="module" src="../Js/profile.js"></script>
 </body>
 </html>
