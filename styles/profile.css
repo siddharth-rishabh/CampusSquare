@@ -917,3 +917,191 @@ button { cursor: pointer; }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* ========================================
+   EDIT PROFILE MODAL
+======================================== */
+
+.edit-profile-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+
+  display: none;
+  align-items: center;
+  justify-content: center;
+
+  padding: 24px;
+  background: rgba(23, 23, 23, 0.48);
+}
+
+/* Modal visibility */
+.edit-profile-overlay.active {
+  display: flex;
+}
+
+/* Modal container */
+.edit-profile-modal {
+  position: relative;
+
+  width: 100%;
+  max-width: 580px;
+  max-height: 88vh;
+
+  display: flex;
+  flex-direction: column;
+
+  overflow: hidden;
+
+  background: var(--bg);
+  border: var(--border) solid var(--ink);
+  border-radius: var(--r);
+  box-shadow: 8px 8px 0 rgba(23, 23, 23, 0.16);
+}
+
+/* Modal header */
+.edit-profile-modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+
+  padding: 20px 24px;
+
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+
+.edit-profile-modal__header p {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.edit-profile-modal__title {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+/* Modal body */
+.edit-profile-modal__body {
+  padding: 24px;
+  overflow-y: auto;
+}
+
+/* Form layout */
+.edit-profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* Form sections */
+.edit-profile-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.edit-profile-section__title {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 800;
+
+  padding-bottom: 10px;
+  border-bottom: var(--border) solid var(--ink);
+}
+
+/* Form fields */
+.edit-profile-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.edit-profile-field label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.edit-profile-field input,
+.edit-profile-field textarea {
+  width: 100%;
+  padding: 12px 13px;
+
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--ink);
+
+  background: var(--paper);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r);
+
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.edit-profile-field input:focus,
+.edit-profile-field textarea:focus {
+  border-color: var(--ink);
+  outline: 2px solid var(--yellow);
+  outline-offset: 1px;
+}
+
+.edit-profile-field input::placeholder,
+.edit-profile-field textarea::placeholder {
+  color: #a3a39b;
+}
+
+.edit-profile-field textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* Modal footer */
+.edit-profile-modal__footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+
+  padding: 16px 24px;
+
+  background: var(--bg);
+  border-top: 1px solid var(--line);
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 767px) {
+  .edit-profile-overlay {
+    padding: 12px;
+    align-items: flex-end;
+  }
+
+  .edit-profile-modal {
+    max-height: 92vh;
+  }
+
+  .edit-profile-modal__header {
+    padding: 18px;
+  }
+
+  .edit-profile-modal__body {
+    padding: 18px;
+  }
+
+  .edit-profile-modal__footer {
+    padding: 14px 18px;
+  }
+
+  .edit-profile-modal__title {
+    font-size: 23px;
+  }
+}
