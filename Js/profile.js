@@ -21,7 +21,12 @@ const bio = document.querySelector("#profile-bio");
 const coverImg = document.querySelector(".cover__img");
 const cvrEdtBtn = document.querySelector("#edit-cover-btn");
 
-const profile_id= "user_002";
+const editForm = document.querySelector(".edit-profile-overlay");
+const cancelBtnForm = document.querySelector("#cancel-edit-profile");
+const closeEditProfile = document.querySelector("#close-edit-profile");
+const editProfileModal = document.querySelector("#edit-profile-modal");
+
+const profile_id= "user_001";
 
 const user = services.getUserById(profile_id);
 
@@ -41,3 +46,16 @@ abtCollege.textContent = COLLEGE_NAME;
 abtDepartment.textContent = user.department;
 abtYear.textContent = user.graduationYear;
 degree.textContent = user.degree;
+
+function showForm(){
+    editForm.classList.add("active");
+}
+
+function hideForm(){
+    editForm.classList.remove("active");
+}
+
+edtPrflBtn.addEventListener("click", showForm);
+cancelBtnForm.addEventListener("click", hideForm);
+closeEditProfile.addEventListener("click", hideForm);
+editProfileModal.addEventListener("click", hideForm);
